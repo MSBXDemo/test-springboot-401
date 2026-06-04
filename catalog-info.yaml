@@ -1,0 +1,25 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-springboot-401
+  title: Test-springboot-401
+  description: test-springboot-401
+  annotations:
+    mc/cost-center: "MC-1234"
+    mc/target-cloud: aws
+    mc/budget-cap-usd: "2000"
+    mc/ttl-days: "30"
+    mc/ttl-status: active
+    mc/provisioned-date: "${{ '' | now }}"
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: test-springboot-401
+    backstage.io/kubernetes-namespace: sandbox-test-springboot-401
+    github.com/project-slug: MSBXDemo/test-springboot-401
+  tags:
+    - java
+    - spring-boot
+    - aws
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/payments-engineering

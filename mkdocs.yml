@@ -1,0 +1,4 @@
+site_name: test-springboot-401
+docs_dir: docs
+plugins:
+  - techdocs-core
